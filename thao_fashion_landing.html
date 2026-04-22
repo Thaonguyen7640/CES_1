@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Thảo - The Art of Elegance</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700&family=Noto+Serif:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "primary-fixed": "#ffddb1",
+                    "surface-variant": "#e4e2dd",
+                    "error": "#ba1a1a",
+                    "primary-fixed-dim": "#e2c195",
+                    "inverse-on-surface": "#f2f1ec",
+                    "surface": "#fbf9f4",
+                    "on-primary-container": "#4f3918",
+                    "background": "#fbf9f4",
+                    "on-primary-fixed": "#291800",
+                    "on-secondary-container": "#656464",
+                    "on-background": "#1b1c19",
+                    "on-secondary-fixed-variant": "#474746",
+                    "error-container": "#ffdad6",
+                    "primary": "#735a36",
+                    "secondary-fixed-dim": "#c8c6c5",
+                    "on-error": "#ffffff",
+                    "surface-dim": "#dbdad5",
+                    "surface-container-highest": "#e4e2dd",
+                    "on-secondary-fixed": "#1b1c1c",
+                    "tertiary-container": "#b2a69c",
+                    "secondary": "#5f5e5e",
+                    "tertiary": "#675d54",
+                    "on-error-container": "#93000a",
+                    "outline-variant": "#d1c5b7",
+                    "on-tertiary-container": "#443c34",
+                    "outline": "#7f756a",
+                    "surface-container-high": "#eae8e3",
+                    "on-tertiary": "#ffffff",
+                    "tertiary-fixed-dim": "#d2c4b9",
+                    "on-primary": "#ffffff",
+                    "surface-bright": "#fbf9f4",
+                    "inverse-primary": "#e2c195",
+                    "surface-container-low": "#f5f3ee",
+                    "on-secondary": "#ffffff",
+                    "secondary-fixed": "#e4e2e1",
+                    "on-primary-fixed-variant": "#594321",
+                    "secondary-container": "#e4e2e1",
+                    "surface-tint": "#735a36",
+                    "on-tertiary-fixed": "#211a14",
+                    "inverse-surface": "#30312e",
+                    "on-surface-variant": "#4e453b",
+                    "primary-container": "#c2a379",
+                    "surface-container-lowest": "#ffffff",
+                    "surface-container": "#f0eee9",
+                    "on-tertiary-fixed-variant": "#4e453d",
+                    "on-surface": "#1b1c19",
+                    "tertiary-fixed": "#eee0d5"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "spacing": {},
+            "fontFamily": {
+                    "headline": [
+                            "Noto Serif"
+                    ],
+                    "body": [
+                            "Manrope"
+                    ],
+                    "label": [
+                            "Manrope"
+                    ]
+            }
+    },
+        },
+      }
+    </script>
+<style>
+        body { font-family: 'Manrope', sans-serif; }
+        h1, h2, h3, h4, h5, h6, .font-headline { font-family: 'Noto Serif', serif; }
+        .font-label { font-family: 'Manrope', sans-serif; letter-spacing: 0.1em; text-transform: uppercase; }
+        .glass-overlay { background: rgba(251, 249, 244, 0.8); backdrop-filter: blur(20px); }
+        .gradient-champagne { background: linear-gradient(45deg, #735a36, #c2a379); }
+    </style>
+</head>
+<body class="bg-surface text-on-surface antialiased selection:bg-primary-fixed selection:text-on-primary-fixed min-h-screen flex flex-col">
+<!-- TopNavBar Shared Component -->
+<header class="fixed top-0 w-full z-50 bg-stone-50/80 dark:bg-stone-950/80 backdrop-blur-xl bg-stone-100/10">
+<div class="flex justify-between items-center px-12 py-8 w-full max-w-[1440px] mx-auto">
+<!-- Navigation Links -->
+<nav class="hidden md:flex items-center gap-8 font-serif uppercase tracking-widest text-sm">
+<a class="text-stone-500 dark:text-stone-400 hover:text-stone-900 dark:hover:text-stone-100 transition-colors duration-500 scale-100 active:scale-95 transition-transform" href="#collections">Collections</a>
+<a class="text-stone-500 dark:text-stone-400 hover:text-stone-900 dark:hover:text-stone-100 transition-colors duration-500 scale-100 active:scale-95 transition-transform" href="#philosophy">Philosophy</a>
+<a class="text-stone-500 dark:text-stone-400 hover:text-stone-900 dark:hover:text-stone-100 transition-colors duration-500 scale-100 active:scale-95 transition-transform" href="#press">Press</a>
+<a class="text-stone-500 dark:text-stone-400 hover:text-stone-900 dark:hover:text-stone-100 transition-colors duration-500 scale-100 active:scale-95 transition-transform" href="#appointments">Appointments</a>
+</nav>
+<!-- Brand Logo -->
+<div class="absolute left-1/2 -translate-x-1/2">
+<a class="text-3xl font-serif tracking-tighter text-stone-900 dark:text-stone-50" href="/">THẢO</a>
+</div>
+<!-- Trailing Action -->
+<div class="flex items-center justify-end flex-1 md:flex-none">
+<a class="font-serif uppercase tracking-widest text-sm text-stone-800 dark:text-stone-200 hover:text-stone-900 dark:hover:text-stone-100 transition-colors duration-500" href="#book">Book Now</a>
+</div>
+</div>
+</header>
+<main class="flex-grow pt-32">
+<!-- Hero Section -->
+<section class="relative h-[921px] min-h-[600px] w-full max-w-[1440px] mx-auto px-6 md:px-12 mb-32 flex items-center">
+<div class="absolute inset-0 z-0 px-6 md:px-12 pb-12">
+<img alt="High fashion editorial, model in flowing beige silk dress against minimalist concrete background, soft natural lighting" class="w-full h-full object-cover rounded-lg" data-alt="High fashion editorial, model in flowing beige silk dress against minimalist concrete background, soft natural lighting" src="images/hero.jpg"/>
+</div>
+<div class="relative z-10 w-full md:w-1/2 glass-overlay p-12 md:p-16 rounded-lg ml-0 md:ml-12 mt-32 md:mt-0">
+<h1 class="font-headline text-[3.5rem] leading-[1.1] tracking-[-0.02em] text-on-surface mb-6">The Art of Elegance</h1>
+<p class="font-body text-lg leading-[1.6] text-secondary mb-10 max-w-md">Where meticulous craftsmanship meets ethereal design. Discover garments created not just to be worn, but to be experienced.</p>
+<a class="inline-flex items-center gap-2 group text-on-surface hover:text-primary transition-colors duration-300" href="#collections">
+<span class="font-label text-xs uppercase tracking-[0.1em] border-b border-transparent group-hover:border-primary pb-1 transition-colors">Discover the Collection</span>
+<span class="material-symbols-outlined text-sm transition-transform group-hover:translate-x-1">arrow_forward</span>
+</a>
+</div>
+</section>
+<!-- About / Philosophy Section -->
+<section class="w-full max-w-[1440px] mx-auto px-6 md:px-12 mb-32" id="philosophy">
+<div class="flex flex-col md:flex-row items-center gap-16 md:gap-32">
+<div class="w-full md:w-5/12 order-2 md:order-1">
+<h2 class="font-headline text-3xl md:text-4xl text-on-surface mb-8">Timeless Luxury</h2>
+<p class="font-body text-secondary leading-[1.8] mb-6 text-lg">
+                        "For me, true luxury isn't loud. It's the quiet whisper of silk against the skin, the invisible handwork inside a seam, the precise weight of a perfectly tailored wool coat."
+                    </p>
+<p class="font-body text-secondary leading-[1.8] mb-10">
+                        Thảo's atelier is built on a foundation of slow fashion, honoring traditional techniques while challenging modern silhouettes. Every piece is an exploration of form, texture, and the wearer's intrinsic grace.
+                    </p>
+<div class="text-sm font-label text-on-surface opacity-60">Thảo — Founder & Head Designer</div>
+</div>
+<div class="w-full md:w-7/12 order-1 md:order-2">
+<img alt="Black and white portrait of an elegant fashion designer in her minimalist atelier, adjusting a garment on a dress form" class="w-full h-full object-cover rounded-lg" data-alt="Black and white portrait of an elegant fashion designer in her minimalist atelier, adjusting a garment on a dress form" src="images/designer.jpg"/>
+</div>
+</div>
+</section>
+<!-- Collection Showcase (Bento-style Grid) -->
+<section class="w-full max-w-[1440px] mx-auto px-6 md:px-12 mb-32 bg-surface-container-low py-24 rounded-xl" id="collections">
+<div class="flex justify-between items-end mb-16 px-6 md:px-12">
+<h2 class="font-headline text-4xl text-on-surface">Archive<br/>Collection 01</h2>
+<a class="font-label text-xs hover:text-primary transition-colors border-b border-outline-variant pb-1" href="#">View Full Archive</a>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8 px-6 md:px-12">
+<!-- Item 1 -->
+<div class="group cursor-pointer">
+<div class="relative overflow-hidden rounded-lg mb-4 aspect-[3/4]">
+<img alt="Close up of intricate embroidery on cream colored silk fabric, soft lighting highlighting the texture" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Close up of intricate embroidery on cream colored silk fabric, soft lighting highlighting the texture" src="images/look01.jpg"/>
+</div>
+<h3 class="font-label text-xs text-on-surface mb-1">Look 01 — Silk Organza</h3>
+<p class="font-body text-sm text-secondary">Hand-pleated bodice detail.</p>
+</div>
+<!-- Item 2 -->
+<div class="group cursor-pointer md:mt-12">
+<div class="relative overflow-hidden rounded-lg mb-4 aspect-[3/4]">
+<img alt="Detail shot of a tailored charcoal wool coat with architectural shoulders, minimalist setting" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Detail shot of a tailored charcoal wool coat with architectural shoulders, minimalist setting" src="images/look04.jpg"/>
+</div>
+<h3 class="font-label text-xs text-on-surface mb-1">Look 04 — Charcoal Wool</h3>
+<p class="font-body text-sm text-secondary">Architectural shoulder construction.</p>
+</div>
+<!-- Item 3 -->
+<div class="group cursor-pointer">
+<div class="relative overflow-hidden rounded-lg mb-4 aspect-[3/4]">
+<img alt="Model walking away wearing a flowing champagne backless gown, dramatic lighting" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Model walking away wearing a flowing champagne backless gown, dramatic lighting" src="images/look07.jpg"/>
+</div>
+<h3 class="font-label text-xs text-on-surface mb-1">Look 07 — Bias Cut Crepe</h3>
+<p class="font-body text-sm text-secondary">Fluid motion, draped back.</p>
+</div>
+</div>
+</section>
+<!-- Booking Form Section -->
+<section class="w-full max-w-4xl mx-auto px-6 md:px-12 mb-32" id="appointments">
+<div class="bg-surface-container-lowest p-12 md:p-20 rounded-xl shadow-[0_20px_60px_rgba(27,28,25,0.04)]">
+<div class="text-center mb-12">
+<h2 class="font-headline text-3xl text-on-surface mb-4">Private Consultation</h2>
+<p class="font-body text-secondary">Book an appointment at the atelier for bespoke commissions or bridal inquiries.</p>
+</div>
+<form class="space-y-8">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+<div class="relative">
+<input class="block w-full border-0 border-b border-outline-variant bg-transparent py-3 px-0 font-body text-on-surface focus:ring-0 focus:border-primary transition-colors peer placeholder-transparent" id="name" placeholder="Name" type="text"/>
+<label class="absolute left-0 -top-3.5 font-label text-[10px] text-secondary transition-all peer-placeholder-shown:text-sm peer-placeholder-shown:top-3 peer-placeholder-shown:font-body peer-focus:-top-3.5 peer-focus:text-[10px] peer-focus:font-label peer-focus:text-primary" for="name">Full Name</label>
+</div>
+<div class="relative">
+<input class="block w-full border-0 border-b border-outline-variant bg-transparent py-3 px-0 font-body text-on-surface focus:ring-0 focus:border-primary transition-colors peer placeholder-transparent" id="email" placeholder="Email" type="email"/>
+<label class="absolute left-0 -top-3.5 font-label text-[10px] text-secondary transition-all peer-placeholder-shown:text-sm peer-placeholder-shown:top-3 peer-placeholder-shown:font-body peer-focus:-top-3.5 peer-focus:text-[10px] peer-focus:font-label peer-focus:text-primary" for="email">Email Address</label>
+</div>
+</div>
+<div class="relative">
+<select class="block w-full border-0 border-b border-outline-variant bg-transparent py-3 px-0 font-body text-on-surface focus:ring-0 focus:border-primary transition-colors appearance-none" id="inquiry">
+<option class="text-secondary" disabled="" selected="" value="">Select Inquiry Type</option>
+<option value="bespoke">Bespoke Commission</option>
+<option value="bridal">Bridal Consultation</option>
+<option value="viewing">Collection Viewing</option>
+</select>
+<span class="material-symbols-outlined absolute right-0 top-3 text-secondary pointer-events-none">expand_more</span>
+</div>
+<div class="relative">
+<textarea class="block w-full border-0 border-b border-outline-variant bg-transparent py-3 px-0 font-body text-on-surface focus:ring-0 focus:border-primary transition-colors peer placeholder-transparent resize-none" id="message" placeholder="Message" rows="3"></textarea>
+<label class="absolute left-0 -top-3.5 font-label text-[10px] text-secondary transition-all peer-placeholder-shown:text-sm peer-placeholder-shown:top-3 peer-placeholder-shown:font-body peer-focus:-top-3.5 peer-focus:text-[10px] peer-focus:font-label peer-focus:text-primary" for="message">Details</label>
+</div>
+<div class="pt-4 text-center">
+<button class="gradient-champagne text-on-primary font-label text-xs px-12 py-4 rounded-md tracking-widest hover:brightness-110 transition-all duration-300" type="button">Request Appointment</button>
+</div>
+</form>
+</div>
+</section>
+</main>
+<!-- Footer Shared Component -->
+<footer class="w-full bg-stone-100 dark:bg-stone-900 tonal shift from surface to surface-container-low flat">
+<div class="flex flex-col items-center gap-12 px-12 py-24 w-full max-w-[1440px] mx-auto">
+<!-- Brand Logo -->
+<div class="text-xl font-serif text-stone-900 dark:text-stone-100">THẢO</div>
+<!-- Navigation Links -->
+<nav class="flex flex-wrap justify-center gap-8 font-sans text-xs uppercase tracking-[0.2em] text-stone-800 dark:text-stone-200">
+<a class="text-stone-500 dark:text-stone-400 hover:underline underline-offset-8 decoration-stone-300 opacity-100 hover:opacity-80 transition-opacity" href="#">Journal</a>
+<a class="font-bold text-stone-900 dark:text-stone-50 opacity-100 hover:opacity-80 transition-opacity" href="#collections">Collections</a>
+<a class="text-stone-500 dark:text-stone-400 hover:underline underline-offset-8 decoration-stone-300 opacity-100 hover:opacity-80 transition-opacity" href="#">Inquiries</a>
+<a class="text-stone-500 dark:text-stone-400 hover:underline underline-offset-8 decoration-stone-300 opacity-100 hover:opacity-80 transition-opacity" href="#">Privacy</a>
+</nav>
+<!-- Copyright -->
+<div class="font-sans text-xs uppercase tracking-[0.2em] text-stone-500 dark:text-stone-400">
+                © 2024 Atelier Thảo. Handcrafted Elegance.
+            </div>
+</div>
+</footer>
+</body></html>
